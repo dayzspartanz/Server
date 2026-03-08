@@ -1,5 +1,5 @@
 {
-	"Version": "1.01",
+	"Version": "1.00",
 	"FileList": "http://26.113.252.163/dayz/filelist.json",
 	"FileDelete": "http://26.113.252.163/dayz/filedelete.json",
 	"DownloadUpdate": "http://26.113.252.163/dayz/game/",
